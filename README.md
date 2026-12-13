@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="assets/imagens/Arasaka_ Código para um Amanhã Melhor.png" width="100%" alt="Arasaka Cyberpunk Banner">
+  <img src="assets /imagens/Arasaka_ Código para um Amanhã Melhor.png" width="100%" alt="Arasaka Cyberpunk Banner">
 </p>
 
 <h1 align="center">ARASAKA CORPORATION</h1>
